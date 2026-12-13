@@ -1,6 +1,6 @@
 # RAG retrieval quality gate
 
-[![CI](https://github.com/rxlee123/rag-eval-action/actions/workflows/ci.yml/badge.svg)](https://github.com/rxlee123/rag-eval-action/actions/workflows/ci.yml)
+[![CI](https://github.com/rxlee123/rag-eval-action/actions/workflows/ci.yml/badge.svg)](https://github.com/rxlee123/rag-eval-action/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/rxlee123/rag-eval-action)](https://github.com/rxlee123/rag-eval-action/releases/tag/v1.0.0) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Check how well your retriever ranks the documents you expect. Compare chunking strategies by running each against the same labeled queries and inspecting missed documents, chunk sizes and latency. The evaluator runs locally on the runner using only Python 3.12’s standard library. It makes no model calls and requires no API key.
 
@@ -91,3 +91,9 @@ python3.12 -m pytest -q
 ## Optional resources
 
 The action is free under the [MIT license](LICENSE). For more evaluation workflows, see the [RAG & Chunking Eval Pro Kit ($19)](https://rxlee3.gumroad.com/l/svysul) for retrieval, chunking, faithfulness and CI templates, or the [RannyX Complete 5-in-1 AI Agent & MCP Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg) with 521 tests and $52 in bundle savings. [Browse the storefront](https://rxlee123.github.io/).
+
+## Related RannyX Actions & Engineering Guides
+
+- Sibling Actions: [AgentEval CI](https://github.com/rxlee123/agent-eval-action) · [LLM Cost Gate](https://github.com/rxlee123/llm-cost-gate-action) · [MCP Contract Lint](https://github.com/rxlee123/mcp-contract-lint-action)
+- Engineering guides: [rxlee123.github.io/#guides](https://rxlee123.github.io/#guides)
+- All CI gates: [rxlee123.github.io/#actions](https://rxlee123.github.io/#actions)

@@ -1,0 +1,2 @@
+{"query_id":"refunds","expected_doc_ids":["policy"],"retrieved_doc_ids":["faq","policy"],"chunk_tokens":[160,240],"latency_ms":48}
+{"query_id":"shipping","expected_doc_ids":["delivery","zones"],"retrieved_doc_ids":["delivery","zones"],"chunk_tokens":[180,220],"latency_ms":36}

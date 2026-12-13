@@ -1,0 +1,29 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pytest
+      - run: python -m pytest -q
+      - uses: ./
+        id: sample
+        with:
+          eval-file: examples/rag-eval.jsonl
+      - run: |
+          test '${{ steps.sample.outputs.status }}' = pass
+          test '${{ steps.sample.outputs.mrr }}' = 0.75
+          test -s '${{ steps.sample.outputs.report-path }}'
+      - uses: ./
+        id: advisory
+        with:
+          eval-file: examples/rag-eval.jsonl
+          min-mrr: '0.9'
+          fail-on-regression: 'false'
+      - run: test '${{ steps.advisory.outputs.status }}' = fail

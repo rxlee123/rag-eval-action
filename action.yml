@@ -1,0 +1,64 @@
+name: RAG Retrieval and Chunking Quality Gate
+description: Evaluate ranked document IDs offline and check recall, MRR, nDCG and latency in CI.
+author: RannyX
+branding:
+  icon: search
+  color: purple
+inputs:
+  eval-file:
+    description: JSON or JSONL retrieval cases
+    required: true
+  top-k:
+    description: Ranked cutoff
+    default: '5'
+  min-recall-at-k:
+    description: Minimum macro recall
+    default: '0.80'
+  min-mrr:
+    description: Minimum mean reciprocal rank
+    default: '0.70'
+  min-ndcg-at-k:
+    description: Minimum macro normalized discounted cumulative gain
+    default: '0.75'
+  max-p95-latency-ms:
+    description: Maximum p95 milliseconds (zero disables)
+    default: '0'
+  fail-on-regression:
+    description: Fail the step on threshold violations
+    default: 'true'
+outputs:
+  status:
+    description: pass or fail
+    value: ${{ steps.eval.outputs.status }}
+  recall-at-k:
+    description: Macro recall
+    value: ${{ steps.eval.outputs.recall-at-k }}
+  mrr:
+    description: Mean reciprocal rank
+    value: ${{ steps.eval.outputs.mrr }}
+  ndcg-at-k:
+    description: Macro nDCG
+    value: ${{ steps.eval.outputs.ndcg-at-k }}
+  hit-rate-at-k:
+    description: Fraction of queries with a relevant result in the cutoff
+    value: ${{ steps.eval.outputs.hit-rate-at-k }}
+  report-path:
+    description: Workspace-relative JSON report path
+    value: ${{ steps.eval.outputs.report-path }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - id: eval
+      shell: bash
+      env:
+        EVAL_FILE: ${{ inputs.eval-file }}
+        TOP_K: ${{ inputs.top-k }}
+        MIN_RECALL_AT_K: ${{ inputs.min-recall-at-k }}
+        MIN_MRR: ${{ inputs.min-mrr }}
+        MIN_NDCG_AT_K: ${{ inputs.min-ndcg-at-k }}
+        MAX_P95_LATENCY_MS: ${{ inputs.max-p95-latency-ms }}
+        FAIL_ON_REGRESSION: ${{ inputs.fail-on-regression }}
+      run: python -I "$GITHUB_ACTION_PATH/src/rag_eval_action.py"

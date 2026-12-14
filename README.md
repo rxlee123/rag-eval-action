@@ -100,7 +100,7 @@ The action is free under the [MIT license](LICENSE). For more evaluation workflo
 
 ## RannyX tools, servers & services
 
-Try [RAG Eval Sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
+Preview chunk boundaries and overlap in the [RAG Chunking Visualizer](https://rxlee123.github.io/tools/rag-chunk-visualizer.html), then check retrieval scores in the [RAG Eval Sandbox](https://rxlee123.github.io/tools/rag-eval-sandbox.html). Both are free [browser tools](https://rxlee123.github.io/tools/) with no CDN dependencies.
 
 Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
 

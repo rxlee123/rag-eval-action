@@ -106,6 +106,8 @@ Preview chunk boundaries and overlap in the [RAG Chunking Visualizer](https://rx
 
 For a machine-readable overlap report before indexing, run [`rag_chunk_audit.py`](https://gist.github.com/rxlee123/2aab5d272cfcfad0874947cb269df134) with `notes.md --json`.
 
+Estimate index size and monthly embedding costs with [`rag_vector_cost_calc.py`](https://gist.github.com/rxlee123/7abc44ce4a52ed87ae1f016e9a4d05f7).
+
 Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
 
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [RAG & Chunking Eval Pro Kit ($19)](https://rxlee3.gumroad.com/l/svysul) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).

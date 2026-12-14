@@ -92,6 +92,8 @@ python3.12 -m pytest -q
 
 The action is free under the [MIT license](LICENSE). For more evaluation workflows, see the [RAG & Chunking Eval Pro Kit ($19)](https://rxlee3.gumroad.com/l/svysul) for retrieval, chunking, faithfulness and CI templates, or the [RannyX Complete 5-in-1 AI Agent & MCP Engineering Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg) with 521 tests and $52 in bundle savings. [Browse the storefront](https://rxlee123.github.io/).
 
+The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $80 compared with buying all seven kits separately.
+
 ## Related RannyX Actions & Engineering Guides
 
 - Sibling Actions: [AgentEval CI](https://github.com/rxlee123/agent-eval-action) · [LLM Cost Gate](https://github.com/rxlee123/llm-cost-gate-action) · [MCP Contract Lint](https://github.com/rxlee123/mcp-contract-lint-action)

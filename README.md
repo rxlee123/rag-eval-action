@@ -111,3 +111,5 @@ Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [RAG & Chunking Eval Pro Kit ($19)](https://rxlee3.gumroad.com/l/svysul) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
 
 <!-- RannyX ecosystem links -->
+
+Tool #20: [LLM Context-Window Packer](https://rxlee123.github.io/tools/llm-context-window-packer.html) — fit prompts, RAG context, and tool output to a model budget.
